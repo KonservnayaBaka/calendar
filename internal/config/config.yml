@@ -1,0 +1,6 @@
+app:
+  level: "debug"
+
+server:
+  port: 8085
+  timeout: 5s
